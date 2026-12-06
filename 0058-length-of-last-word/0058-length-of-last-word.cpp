@@ -1,12 +1,10 @@
 class Solution {
 public:
     int lengthOfLastWord(string s) {
-        int n=s.length();
-        while(s[n-1] == ' '){
+        while(s.back() == ' '){
             s.pop_back();
-            n--;
         }
-        int m=s.length();
+        int n=s.length();
         int count=0;
         for(int i=n-1;i>=0;i--){
             if(s[i]!=' '){
