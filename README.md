@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Aadityamishra001/LEETCODE/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Aadityamishra001/LEETCODE/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/Aadityamishra001/LEETCODE/tree/master/0070-climbing-stairs) |
+| [0168-excel-sheet-column-title](https://github.com/Aadityamishra001/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0258-add-digits](https://github.com/Aadityamishra001/LEETCODE/tree/master/0258-add-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Aadityamishra001/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [2427-number-of-common-factors](https://github.com/Aadityamishra001/LEETCODE/tree/master/2427-number-of-common-factors) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/Aadityamishra001/LEETCODE/tree/master/0058-length-of-last-word) |
+| [0168-excel-sheet-column-title](https://github.com/Aadityamishra001/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0925-long-pressed-name](https://github.com/Aadityamishra001/LEETCODE/tree/master/0925-long-pressed-name) |
 | [1768-merge-strings-alternately](https://github.com/Aadityamishra001/LEETCODE/tree/master/1768-merge-strings-alternately) |
 ## Hash Table
