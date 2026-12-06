@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Aadityamishra001/LEETCODE/tree/master/0136-single-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aadityamishra001/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Aadityamishra001/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Aadityamishra001/LEETCODE/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Two Pointers
 |  |
 | ------- |
@@ -56,8 +57,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aadityamishra001/LEETCODE/tree/master/0001-two-sum) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Aadityamishra001/LEETCODE/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Aadityamishra001/LEETCODE/tree/master/0136-single-number) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Aadityamishra001/LEETCODE/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 <!---LeetCode Topics End-->
