@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0925-long-pressed-name](https://github.com/Aadityamishra001/LEETCODE/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aadityamishra001/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/Aadityamishra001/LEETCODE/tree/master/1768-merge-strings-alternately) |
 ## Sorting
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/Aadityamishra001/LEETCODE/tree/master/0058-length-of-last-word) |
+| [0925-long-pressed-name](https://github.com/Aadityamishra001/LEETCODE/tree/master/0925-long-pressed-name) |
 | [1768-merge-strings-alternately](https://github.com/Aadityamishra001/LEETCODE/tree/master/1768-merge-strings-alternately) |
 ## Hash Table
 |  |
