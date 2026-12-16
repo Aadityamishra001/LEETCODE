@@ -4,7 +4,6 @@ public:
         vector<int> ans;
         int n=nums.size();
         vector<int> freq(n + 1, 0);
-        int no=0;
         for(int i=0;i<n;i++){
             freq[nums[i]]++;
             if(freq[nums[i]]==2){
