@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Aadityamishra001/LEETCODE/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Aadityamishra001/LEETCODE/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Aadityamishra001/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Aadityamishra001/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/Aadityamishra001/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0258-add-digits](https://github.com/Aadityamishra001/LEETCODE/tree/master/0258-add-digits) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Aadityamishra001/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/Aadityamishra001/LEETCODE/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/Aadityamishra001/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0925-long-pressed-name](https://github.com/Aadityamishra001/LEETCODE/tree/master/0925-long-pressed-name) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Aadityamishra001/LEETCODE/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Aadityamishra001/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Aadityamishra001/LEETCODE/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Aadityamishra001/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Aadityamishra001/LEETCODE/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
